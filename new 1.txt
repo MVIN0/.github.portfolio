@@ -198,27 +198,17 @@
 </section>
 
 <section id="contact">
+  
+<h2>Contact</h2>
+    
 
-    <h2>Contact</h2>
+<p>Email: <a href="mailto:blvckmaino02@outlook.com">blvckmaino02@outlook.com</a></p>
+ 
 
-    <div class="contact-grid">
+<p>GitHub: <a href="https://github.com/MVIN0" target="_blank">github.com/MVIN0</a></p>
 
-        <a href="#">
-            <i class="fab fa-linkedin"></i>
-            LinkedIn
-        </a>
 
-        <a href="#">
-            <i class="fab fa-github"></i>
-            GitHub
-        </a>
-
-        <a href="mailto:your@email.com">
-            <i class="fas fa-envelope"></i>
-            Email
-        </a>
-
-    </div>
+</section>
 
 </section>
 
