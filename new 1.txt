@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seth Maino | IT Support Technician</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        Seth Maino
+    </div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="themeToggle">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="badge">
+            Certificate III in Information Technology Graduate
+        </span>
+
+        <h1>
+            Hi, I'm <span>Seth Maino</span>
+        </h1>
+
+        <h2 id="typing"></h2>
+
+        <p>
+            Passionate IT graduate with practical experience in Microsoft 365,
+            Active Directory, networking, troubleshooting, and end-user support.
+            Seeking an opportunity to begin my career within the IT industry as
+            a Junior Help Desk Support Technician.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="Seth_Maino_Resume.pdf" class="btn-primary">
+                Download Resume
+            </a>
+
+            <a href="#contact" class="btn-secondary">
+                Contact Me
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <div class="stat-card">
+        <h2>3+</h2>
+        <p>IT Projects</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>20+</h2>
+        <p>Technical Skills</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>100%</h2>
+        <p>Committed to Learning</p>
+    </div>
+
+</section>
+
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        I recently completed my Certificate III in Information Technology and
+        have developed strong skills in customer service, troubleshooting,
+        Active Directory administration, Microsoft 365, networking, and hardware
+        support. Through practical projects and simulated workplace environments,
+        I have gained experience resolving technical issues and supporting users.
+    </p>
+
+</section>
+
+<section id="skills">
+
+    <h2>Technical Skills</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <i class="fab fa-microsoft"></i>
+            <h3>Microsoft 365</h3>
+            <p>Outlook, Teams, OneDrive</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-users-cog"></i>
+            <h3>Active Directory</h3>
+            <p>User & Group Management</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-network-wired"></i>
+            <h3>Networking</h3>
+            <p>TCP/IP, DNS, DHCP</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-laptop-medical"></i>
+            <h3>Troubleshooting</h3>
+            <p>Hardware & Software Support</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-headset"></i>
+            <h3>Help Desk</h3>
+            <p>Customer Support & Ticketing</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-windows"></i>
+            <h3>Windows</h3>
+            <p>Windows 10 & 11</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <h3>Business Network Deployment</h3>
+
+            <p>
+                Designed and configured a small business network,
+                implemented IP addressing and tested connectivity.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Active Directory Administration</h3>
+
+            <p>
+                Created user accounts, organisational units,
+                managed permissions and applied group policies.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Help Desk Support Simulation</h3>
+
+            <p>
+                Diagnosed software and hardware issues while
+                documenting support procedures and resolutions.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="learning">
+
+    <h2>Currently Learning</h2>
+
+    <ul>
+
+        <li>PowerShell Automation</li>
+        <li>Microsoft Azure Fundamentals</li>
+        <li>Windows Server Administration</li>
+        <li>Cyber Security Basics</li>
+
+    </ul>
+
+</section>
+
+<section id="contact">
+
+    <h2>Contact</h2>
+
+    <div class="contact-grid">
+
+        <a href="#">
+            <i class="fab fa-linkedin"></i>
+            LinkedIn
+        </a>
+
+        <a href="#">
+            <i class="fab fa-github"></i>
+            GitHub
+        </a>
+
+        <a href="mailto:your@email.com">
+            <i class="fas fa-envelope"></i>
+            Email
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>Seth Maino</h3>
+
+    <p>Junior Help Desk Support Technician</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
